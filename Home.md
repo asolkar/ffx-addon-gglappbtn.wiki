@@ -8,7 +8,8 @@ Welcome to the ffx-addon-gglappbtn wiki!
 * Create a test profile, mainly to disable Extension Signing
 
 ```
-    /C/Program\ Files/Nightly/firefox.exe --profile /C/Users/.../ffx-addon-prof
+    /C/Program\ Files/Nightly/firefox.exe \
+        --profile /C/Users/.../ffx-addon-prof
 ```
 
 * In the Firefox window that opens, open `about:config` and set `xpinstall.signatures.required` to `false`
