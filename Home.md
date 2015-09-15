@@ -14,5 +14,7 @@ Welcome to the ffx-addon-gglappbtn wiki!
 * In the Firefox window that opens, open `about:config` and set `xpinstall.signatures.required` to `false`
 * Navigate into the add-on directory and use the following to invoke debug run:
 
+```
     jpm run --binary /C/Program\ Files/Nightly/firefox.exe \
             --profile /C/Users/.../ffx-addon-prof --debug
+```
